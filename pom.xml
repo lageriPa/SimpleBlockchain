@@ -1,0 +1,17 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>ru.study.java</groupId>
+  <artifactId>SimpleBlockchain</artifactId>
+  <version>1.0</version>
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.release>17</maven.compiler.release>
+    <exec.mainClass>simpleblockchain.BlockchainGUI</exec.mainClass>
+  </properties>
+  <build><plugins>
+    <plugin><artifactId>maven-compiler-plugin</artifactId><version>3.13.0</version></plugin>
+    <plugin><artifactId>maven-jar-plugin</artifactId><version>3.4.2</version>
+      <configuration><archive><manifest><mainClass>simpleblockchain.BlockchainGUI</mainClass></manifest></archive></configuration>
+    </plugin>
+  </plugins></build>
+</project>
